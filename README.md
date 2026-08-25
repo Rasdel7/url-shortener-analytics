@@ -4,7 +4,7 @@ Full-featured link shortener with click
 tracking, QR generation and analytics.
 
 ## Live Demo
-[Click here](YOUR_STREAMLIT_URL)
+[Click here](https://url-shortener-analytics-imgzdjsumk99qrqbkmgvvu.streamlit.app)
 
 ## Features
 - Shorten any URL with custom codes
